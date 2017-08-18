@@ -5,7 +5,7 @@ These three function patterns can be called in a visible distinct way:
 
 ***
 
-1. #### Function call
+1. #### Function call - example
 ***
 
 ```javascript
@@ -20,7 +20,7 @@ simpleFunction();
 
 ***
 
-2. #### Method call
+2. #### Method call - example
 ***
 
 ```javascript
@@ -38,7 +38,7 @@ simpleObject.method();
 
 ***
 
-3. #### Constructor call
+3. #### Constructor call - example
 ***
 
 ```javascript
