@@ -47,7 +47,7 @@ function simpleConstructor(anyArgument)
    this.attribute = anyArgument;
 }
 
-//Uisng the 'new' operator treats it as a constructor
+//Using the 'new' operator treats it as a constructor
 var anyObject = new simpleConstructor("Hello world");
 
 //Call
