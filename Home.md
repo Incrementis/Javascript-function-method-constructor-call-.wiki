@@ -1,5 +1,9 @@
 # Welcome to the Javascript-function-method-constructor-call- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 Functions, methods and constructors are in Javascript different variations of one common thing and that is **function**.
 These three function patterns can be called in a visible distinct way:  
 
